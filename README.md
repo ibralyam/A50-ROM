@@ -7,7 +7,7 @@ Every ROM is one zip. You flash it once in TWRP.
 - Maintainer: ibralyam (@Ibralyam)
 - Contact: https://t.me/ibralyam
 
-These are repacks. The ROM teams made the ROMs. I port them to the A50, build the installer, and test the zip.
+These are repacks. The ROM teams made the ROMs. I repack them to the A50, build the installer, and test the zip.
 
 [![LineageOS 23.2](https://img.shields.io/badge/ROM-LineageOS_23.2-blue?style=for-the-badge)](ROMS.md#lineageos-232)
 [![RisingOS 6.3](https://img.shields.io/badge/ROM-RisingOS_6.3-brightgreen?style=for-the-badge)](ROMS.md#risingos-63)
