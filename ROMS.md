@@ -35,7 +35,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## LineageOS 23.2
 
-![Banner](<banner-url>)
+![Banner](banners/image.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -60,7 +60,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## RisingOS 6.3
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%281%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -84,7 +84,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## RestlessOS 16.0
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%282%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -110,7 +110,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## AxionOS 2.9
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%283%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -133,7 +133,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## InfinityX 3.12
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%284%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -156,7 +156,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## crDroid 12.12
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%285%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -178,7 +178,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## PixelOS 16.2
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%286%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -200,7 +200,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## DerpfestOS 16.2
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%287%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -222,7 +222,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## Project Sakura 16.3
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%288%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
@@ -244,7 +244,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## EvolutionX 11.4
 
-![Banner](<banner-url>)
+![Banner](banners/image%20%289%29.jpg)
 
 <details>
 <summary>Screenshots</summary>
