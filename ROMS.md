@@ -35,6 +35,15 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ## LineageOS 23.2
 
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
+
 - **Android:** 16 · **Project:** #1 · **Built:** `2026-11-01` · **Published:** `2026-11-08`
 - **Variants:** EROFS & EXT4
 - **Downloads:** ROM · TWRP 3.7.0 · KernelSU Manager
@@ -45,21 +54,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - First project
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KernelSU Manager, MultiDisabler — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KernelSU Manager, MultiDisabler — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## RisingOS 6.3
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 15 · **Project:** #2 · **Built:** `2026-11-06` · **Published:** `2026-11-10`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -70,21 +78,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Second project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## RestlessOS 16.0
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #3 · **Built:** `2026-11-11` · **Published:** `2026-11-12`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -97,21 +104,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
   - Third project
   - Not better for daily use; not as secure as real GrapheneOS
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## AxionOS 2.9
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #4 · **Built:** `2026-11-12` · **Published:** `2026-11-12`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -121,21 +127,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Fourth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## InfinityX 3.12
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #5 · **Built:** `2026-11-13` · **Published:** `2026-11-13`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -145,21 +150,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Fifth project
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## crDroid 12.12
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #6 · **Built:** `2026-11-13` · **Published:** `2026-11-14`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -168,21 +172,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Sixth project
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## PixelOS 16.2
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #7 · **Built:** `2026-11-14` · **Published:** `2026-11-15`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -191,21 +194,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Seventh project
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## DerpfestOS 16.2
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #8 · **Built:** `2026-11-15` · **Published:** `2026-11-15`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -214,21 +216,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Eighth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## Project Sakura 16.3
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #9 · **Built:** `2026-11-16` · **Published:** `2026-11-16`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -237,21 +238,20 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Ninth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
 ## EvolutionX 11.4
+
+![Banner](<banner-url>)
+
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot](<screenshot-url>)
+
+</details>
 
 - **Android:** 16 · **Project:** #10 · **Built:** `2026-11-17` · **Published:** `2026-11-18`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
@@ -260,14 +260,4 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Tenth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-
-<details>
-<summary>Banner & Screenshots</summary>
-
-![Banner](<banner-url>)
-
-![Screenshot](<screenshot-url>)
-
-</details>
-
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
