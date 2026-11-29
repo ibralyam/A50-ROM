@@ -1,5 +1,7 @@
 # A50-ROM
 
+![A50-ROM Banner](banners/image.jpg)
+
 Android 15 and 16 custom ROMs for the Samsung Galaxy A50.
 Every ROM is one zip. You flash it once in TWRP.
 
