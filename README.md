@@ -49,8 +49,6 @@ Go to the Releases page. Each ROM version has its own release.
 | Project Sakura | 16.3 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#project-sakura-163) |
 | EvolutionX | 11.4 | 16 | Built in | [ROMS.md](ROMS.md#evolutionx-114) |
 
-"Built in" means the GSI already has Google apps. The zip does not add any.
-
 ## What every zip does
 
 The installer runs these steps in order:
