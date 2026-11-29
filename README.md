@@ -17,8 +17,8 @@ Go to the Releases page. Each ROM version has its own release.
 
 | ROM | Version | Android | Google apps | Details |
 | --- | --- | --- | --- | --- |
-| LineageOS | 23.2 | 16 | Gapps build | [ROMS.md](ROMS.md#lineageos-232) |
-| RisingOS | 6.3 | 15 | BiTGApps ROAR | [ROMS.md](ROMS.md#risingos-63) |
+| LineageOS | 23.2 | 16 | Built in | [ROMS.md](ROMS.md#lineageos-232) |
+| RisingOS | 6.3 | 15 | BiTGApps Core | [ROMS.md](ROMS.md#risingos-63) |
 | RestlessOS | 16.0 | 16 | None | [ROMS.md](ROMS.md#restlessos-160) |
 | AxionOS | 2.9 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#axionos-29) |
 | InfinityX | 3.12 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#infinityx-312) |
