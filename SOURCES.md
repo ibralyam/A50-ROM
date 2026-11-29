@@ -10,7 +10,7 @@ Every part of the zips comes from someone else's work. Thank you to all of them.
 | GSI (system) | Depends on the ROM. Most come from the `doze off` GitHub releases. |
 | Kernel | FreshROMs Mint Kernel, build `xbeta-1413_a50dx` |
 | KernelSU Manager | [rsuntk/KernelSU v1.0.3-38-legacy](https://github.com/rsuntk/KernelSU/releases/tag/v1.0.3-38-legacy) |
-| MultiDisabler | [Eureka ROMs SourceForge](https://sourceforge.net/projects/eurekaroms/postdownload) |
+| MultiDisabler | [multidisabler-samsung-3.1.zip (Eureka ROMs SourceForge)](https://sourceforge.net/projects/eurekaroms/files/web_files/multidisabler-samsung-3.1.zip/download) |
 | System Resizer | [Telegram message #273235](https://t.me/samsunga51/273235) |
 | BiTGApps | [BiTGApps](https://bitgapps.io/) |
 
