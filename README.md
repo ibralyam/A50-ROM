@@ -15,6 +15,28 @@ These are repacks. The ROM teams made the ROMs. I repack them to the A50, build 
 
 Go to the Releases page. Each ROM version has its own release.
 
+<table>
+  <tr>
+    <td align="center"><img src="banners/image.jpg" alt="LineageOS 23.2" width="240" /></td>
+    <td align="center"><img src="banners/image%20%281%29.jpg" alt="RisingOS 6.3" width="240" /></td>
+    <td align="center"><img src="banners/image%20%282%29.jpg" alt="RestlessOS 16.0" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="banners/image%20%283%29.jpg" alt="AxionOS 2.9" width="240" /></td>
+    <td align="center"><img src="banners/image%20%284%29.jpg" alt="InfinityX 3.12" width="240" /></td>
+    <td align="center"><img src="banners/image%20%285%29.jpg" alt="crDroid 12.12" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="banners/image%20%286%29.jpg" alt="PixelOS 16.2" width="240" /></td>
+    <td align="center"><img src="banners/image%20%287%29.jpg" alt="DerpfestOS 16.2" width="240" /></td>
+    <td align="center"><img src="banners/image%20%288%29.jpg" alt="Project Sakura 16.3" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="banners/image%20%289%29.jpg" alt="EvolutionX 11.4" width="240" /></td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+
 | ROM | Version | Android | Google apps | Details |
 | --- | --- | --- | --- | --- |
 | LineageOS | 23.2 | 16 | Built in | [ROMS.md](ROMS.md#lineageos-232) |
