@@ -9,17 +9,6 @@ Every ROM is one zip. You flash it once in TWRP.
 
 These are repacks. The ROM teams made the ROMs. I repack them to the A50, build the installer, and test the zip.
 
-[![LineageOS 23.2](https://img.shields.io/badge/ROM-LineageOS_23.2-blue?style=for-the-badge)](ROMS.md#lineageos-232)
-[![RisingOS 6.3](https://img.shields.io/badge/ROM-RisingOS_6.3-brightgreen?style=for-the-badge)](ROMS.md#risingos-63)
-[![RestlessOS 16.0](https://img.shields.io/badge/ROM-RestlessOS_16.0-orange?style=for-the-badge)](ROMS.md#restlessos-160)
-[![AxionOS 2.9](https://img.shields.io/badge/ROM-AxionOS_2.9-purple?style=for-the-badge)](ROMS.md#axionos-29)
-[![InfinityX 3.12](https://img.shields.io/badge/ROM-InfinityX_3.12-red?style=for-the-badge)](ROMS.md#infinityx-312)
-[![crDroid 12.12](https://img.shields.io/badge/ROM-crDroid_12.12-teal?style=for-the-badge)](ROMS.md#crdroid-1212)
-[![PixelOS 16.2](https://img.shields.io/badge/ROM-PixelOS_16.2-informational?style=for-the-badge)](ROMS.md#pixelos-162)
-[![DerpFest 16.2](https://img.shields.io/badge/ROM-DerpFest_16.2-critical?style=for-the-badge)](ROMS.md#derpfest-162)
-[![Project Sakura 16.3](https://img.shields.io/badge/ROM-Sakura_16.3-ff69b4?style=for-the-badge)](ROMS.md#project-sakura-163)
-[![Evolution X 11.4](https://img.shields.io/badge/ROM-Evolution_X_11.4-2b5c8f?style=for-the-badge)](ROMS.md#evolution-x-114)
-
 ## Downloads
 
 Go to the Releases page. Each ROM version has its own release.
@@ -33,9 +22,9 @@ Go to the Releases page. Each ROM version has its own release.
 | InfinityX | 3.12 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#infinityx-312) |
 | crDroid | 12.12 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#crdroid-1212) |
 | PixelOS | 16.2 | 16 | Built in | [ROMS.md](ROMS.md#pixelos-162) |
-| DerpFest | 16.2 | 16 | Built in | [ROMS.md](ROMS.md#derpfest-162) |
-| Sakura | 16.3 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#project-sakura-163) |
-| Evolution X | 11.4 | 16 | Built in | [ROMS.md](ROMS.md#evolution-x-114) |
+| DerpfestOS | 16.2 | 16 | Built in | [ROMS.md](ROMS.md#derpfestos-162) |
+| Project Sakura | 16.3 | 16 | BiTGApps Core | [ROMS.md](ROMS.md#project-sakura-163) |
+| EvolutionX | 11.4 | 16 | Built in | [ROMS.md](ROMS.md#evolutionx-114) |
 
 "Built in" means the GSI already has Google apps. The zip does not add any.
 
@@ -74,14 +63,14 @@ TWRP v3 is the recommended recovery. Full steps are in [INSTALL.md](INSTALL.md).
 
 ## Known issues
 
-These do not work on AOSP ROMs for this phone:
+These do not work on these ROMs for this phone:
 
 - Fingerprint (FOD)
-- Vibration (on some builds)
+- Vibration
 - Ultrawide camera
 - Macro camera
 
-Each ROM has its own list in [ROMS.md](ROMS.md).
+Each ROM has its own extra notes or issues in [ROMS.md](ROMS.md).
 The fingerprint tests are in [docs/FINGERPRINT.md](docs/FINGERPRINT.md).
 
 ## Documents
