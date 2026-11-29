@@ -54,7 +54,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - First project
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KernelSU Manager, MultiDisabler — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KernelSU Manager, MultiDisabler see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -78,7 +78,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Second project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -104,7 +104,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
   - Third project
   - Not better for daily use; not as secure as real GrapheneOS
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -127,7 +127,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Fourth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -150,7 +150,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Fifth project
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -172,7 +172,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Sixth project
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -194,7 +194,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Seventh project
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -216,7 +216,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Eighth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -238,7 +238,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Ninth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
 
 ---
 
@@ -260,4 +260,4 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 - **Notes:**
   - Tenth project, so please report bugs kindly
 - **SHA-256:** `<paste hash here>`
-- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer — see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+- **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
