@@ -4,7 +4,7 @@ Android 15 and 16 custom ROMs for the Samsung Galaxy A50.
 Every ROM is one zip. You flash it once in TWRP.
 
 - Device: Samsung Galaxy A50 (SM-A505F, codename a50dd, Exynos 9610)
-- Maintainer: ibralyam (@Ibralyam)
+- Maintainer: @Ibralyam
 - Contact: https://t.me/ibralyam
 
 These are repacks. The ROM teams made the ROMs. I repack them to the A50, build the installer, and test the zip.
