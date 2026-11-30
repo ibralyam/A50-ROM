@@ -71,7 +71,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 </details>
 
 - **Android:** 15 (QPR2) · **Project:** #2 · **Built:** `2026-11-06` · **Published:** `2026-11-10`
-- **Upstream GSI:** `6.3-Celestia` (March 2025 AOSP sync, TrebleDroid / ponces patches)
+- **Upstream GSI:** `6.3-Celestia` (March 2025 AOSP sync, TrebleDroid / ponces patches) · **GSI Maintainer:** `Unknown`
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
 - **Features:**
   - RisingOS Settings
@@ -272,7 +272,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 </details>
 
 - **Android:** 16 (QPR0) · **Project:** #10 · **Built:** `2026-11-17` · **Published:** `2026-11-18`
-- **Upstream GSI:** `2025-11-09` (Unofficial) · **Security Patch:** November 2025
+- **Upstream GSI:** `2025-11-09` (Unofficial) · **GSI Maintainer:** `Unknown` · **Security Patch:** November 2025
 - **Downloads:** ROM · TWRP 3.7.0 · KSU Manager
 - **Features:**
   - Evolver, Gapps build
