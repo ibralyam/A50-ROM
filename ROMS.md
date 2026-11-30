@@ -37,7 +37,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -67,7 +67,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%281%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -95,7 +95,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%282%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -125,7 +125,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%283%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -151,7 +151,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%284%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -177,7 +177,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%285%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -205,7 +205,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%286%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -230,7 +230,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%287%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -257,7 +257,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%288%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
@@ -284,7 +284,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 ![Banner](banners/image%20%289%29.jpg)
 
-<details>
+<details open>
 <summary>Screenshots</summary>
 
 | | |
