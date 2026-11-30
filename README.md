@@ -15,24 +15,24 @@ Go to the Releases page. Each ROM version has its own release.
 
 <table>
   <tr>
-    <td align="center"><img src="banners/image.jpg" alt="LineageOS 23.2" width="360" /></td>
-    <td align="center"><img src="banners/image%20%281%29.jpg" alt="RisingOS 6.3" width="360" /></td>
+    <td align="center"><a href="ROMS.md#lineageos-232"><img src="banners/image.jpg" alt="LineageOS 23.2" width="360" /></a></td>
+    <td align="center"><a href="ROMS.md#risingos-63"><img src="banners/image%20%281%29.jpg" alt="RisingOS 6.3" width="360" /></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="banners/image%20%282%29.jpg" alt="RestlessOS 16.0" width="360" /></td>
-    <td align="center"><img src="banners/image%20%283%29.jpg" alt="AxionOS 2.9" width="360" /></td>
+    <td align="center"><a href="ROMS.md#restlessos-160"><img src="banners/image%20%282%29.jpg" alt="RestlessOS 16.0" width="360" /></a></td>
+    <td align="center"><a href="ROMS.md#axionos-29"><img src="banners/image%20%283%29.jpg" alt="AxionOS 2.9" width="360" /></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="banners/image%20%284%29.jpg" alt="InfinityX 3.12" width="360" /></td>
-    <td align="center"><img src="banners/image%20%285%29.jpg" alt="crDroid 12.12" width="360" /></td>
+    <td align="center"><a href="ROMS.md#infinityx-312"><img src="banners/image%20%284%29.jpg" alt="InfinityX 3.12" width="360" /></a></td>
+    <td align="center"><a href="ROMS.md#crdroid-1212"><img src="banners/image%20%285%29.jpg" alt="crDroid 12.12" width="360" /></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="banners/image%20%286%29.jpg" alt="PixelOS 16.2" width="360" /></td>
-    <td align="center"><img src="banners/image%20%287%29.jpg" alt="DerpfestOS 16.2" width="360" /></td>
+    <td align="center"><a href="ROMS.md#pixelos-162"><img src="banners/image%20%286%29.jpg" alt="PixelOS 16.2" width="360" /></a></td>
+    <td align="center"><a href="ROMS.md#derpfestos-162"><img src="banners/image%20%287%29.jpg" alt="DerpfestOS 16.2" width="360" /></a></td>
   </tr>
   <tr>
-    <td align="center"><img src="banners/image%20%288%29.jpg" alt="Project Sakura 16.3" width="360" /></td>
-    <td align="center"><img src="banners/image%20%289%29.jpg" alt="EvolutionX 11.4" width="360" /></td>
+    <td align="center"><a href="ROMS.md#project-sakura-163"><img src="banners/image%20%288%29.jpg" alt="Project Sakura 16.3" width="360" /></a></td>
+    <td align="center"><a href="ROMS.md#evolutionx-114"><img src="banners/image%20%289%29.jpg" alt="EvolutionX 11.4" width="360" /></a></td>
   </tr>
 </table>
 
