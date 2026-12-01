@@ -42,9 +42,9 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![LineageOS 23.2 SS 1](screenshots/LOS23.2/6305085946029872454_119.jpg) | ![LineageOS 23.2 SS 2](screenshots/LOS23.2/6305085946029872455_119.jpg) |
-| ![LineageOS 23.2 SS 3](screenshots/LOS23.2/6305085946029872456_119.jpg) | ![LineageOS 23.2 SS 4](screenshots/LOS23.2/6305085946029872457_119.jpg) |
-| ![LineageOS 23.2 SS 5](screenshots/LOS23.2/6305085946029872458_119.jpg) | ![LineageOS 23.2 SS 6](screenshots/LOS23.2/6305085946029872459_119.jpg) |
+| <img src="screenshots/LOS23.2/6305085946029872454_119.jpg" alt="LineageOS 23.2 SS 1" width="320" /> | <img src="screenshots/LOS23.2/6305085946029872455_119.jpg" alt="LineageOS 23.2 SS 2" width="320" /> |
+| <img src="screenshots/LOS23.2/6305085946029872456_119.jpg" alt="LineageOS 23.2 SS 3" width="320" /> | <img src="screenshots/LOS23.2/6305085946029872457_119.jpg" alt="LineageOS 23.2 SS 4" width="320" /> |
+| <img src="screenshots/LOS23.2/6305085946029872458_119.jpg" alt="LineageOS 23.2 SS 5" width="320" /> | <img src="screenshots/LOS23.2/6305085946029872459_119.jpg" alt="LineageOS 23.2 SS 6" width="320" /> |
 
 </details>
 
@@ -103,10 +103,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![RestlessOS 16.0 SS 1](screenshots/RestlessOS/6316719083994419917_119.jpg) | ![RestlessOS 16.0 SS 2](screenshots/RestlessOS/6319042639826720260_119.jpg) |
-| ![RestlessOS 16.0 SS 3](screenshots/RestlessOS/6319042639826720261_119.jpg) | ![RestlessOS 16.0 SS 4](screenshots/RestlessOS/6319042639826720262_119.jpg) |
-| ![RestlessOS 16.0 SS 5](screenshots/RestlessOS/6319042639826720263_119.jpg) | ![RestlessOS 16.0 SS 6](screenshots/RestlessOS/6319042639826720264_119.jpg) |
-| ![RestlessOS 16.0 SS 7](screenshots/RestlessOS/6319042639826720265_119.jpg) | ![RestlessOS 16.0 SS 8](screenshots/RestlessOS/6319042639826720266_119.jpg) |
+| <img src="screenshots/RestlessOS/6316719083994419917_119.jpg" alt="RestlessOS 16.0 SS 1" width="320" /> | <img src="screenshots/RestlessOS/6319042639826720260_119.jpg" alt="RestlessOS 16.0 SS 2" width="320" /> |
+| <img src="screenshots/RestlessOS/6319042639826720261_119.jpg" alt="RestlessOS 16.0 SS 3" width="320" /> | <img src="screenshots/RestlessOS/6319042639826720262_119.jpg" alt="RestlessOS 16.0 SS 4" width="320" /> |
+| <img src="screenshots/RestlessOS/6319042639826720263_119.jpg" alt="RestlessOS 16.0 SS 5" width="320" /> | <img src="screenshots/RestlessOS/6319042639826720264_119.jpg" alt="RestlessOS 16.0 SS 6" width="320" /> |
+| <img src="screenshots/RestlessOS/6319042639826720265_119.jpg" alt="RestlessOS 16.0 SS 7" width="320" /> | <img src="screenshots/RestlessOS/6319042639826720266_119.jpg" alt="RestlessOS 16.0 SS 8" width="320" /> |
 
 </details>
 
@@ -136,7 +136,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![AxionOS 2.9 SS 1](screenshots/AxionOS2.9/1.jpg) | ![AxionOS 2.9 SS 2](screenshots/AxionOS2.9/2.jpg) |
+| <img src="screenshots/AxionOS2.9/1.jpg" alt="AxionOS 2.9 SS 1" width="320" /> | <img src="screenshots/AxionOS2.9/2.jpg" alt="AxionOS 2.9 SS 2" width="320" /> |
 
 </details>
 
@@ -162,7 +162,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![InfinityX 3.12 SS 1](screenshots/InfinityX3.12/1.jpg) | ![InfinityX 3.12 SS 2](screenshots/InfinityX3.12/2.jpg) |
+| <img src="screenshots/InfinityX3.12/1.jpg" alt="InfinityX 3.12 SS 1" width="320" /> | <img src="screenshots/InfinityX3.12/2.jpg" alt="InfinityX 3.12 SS 2" width="320" /> |
 
 </details>
 
@@ -188,7 +188,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![crDroid 12.12 SS 1](screenshots/crDroid12.12/1.jpg) | ![crDroid 12.12 SS 2](screenshots/crDroid12.12/2.jpg) |
+| <img src="screenshots/crDroid12.12/1.jpg" alt="crDroid 12.12 SS 1" width="320" /> | <img src="screenshots/crDroid12.12/2.jpg" alt="crDroid 12.12 SS 2" width="320" /> |
 
 </details>
 
@@ -216,7 +216,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![PixelOS 16.2 SS 1](screenshots/PixelOS16.2/1.jpg) | ![PixelOS 16.2 SS 2](screenshots/PixelOS16.2/2.jpg) |
+| <img src="screenshots/PixelOS16.2/1.jpg" alt="PixelOS 16.2 SS 1" width="320" /> | <img src="screenshots/PixelOS16.2/2.jpg" alt="PixelOS 16.2 SS 2" width="320" /> |
 
 </details>
 
@@ -241,7 +241,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![DerpfestOS 16.2 SS 1](screenshots/DerpFest16.2/1.jpg) | ![DerpfestOS 16.2 SS 2](screenshots/DerpFest16.2/2.jpg) |
+| <img src="screenshots/DerpFest16.2/1.jpg" alt="DerpfestOS 16.2 SS 1" width="320" /> | <img src="screenshots/DerpFest16.2/2.jpg" alt="DerpfestOS 16.2 SS 2" width="320" /> |
 
 </details>
 
@@ -268,7 +268,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![Project Sakura 16.3 SS 1](screenshots/ProjectSakura16.3/1.jpg) | ![Project Sakura 16.3 SS 2](screenshots/ProjectSakura16.3/2.jpg) |
+| <img src="screenshots/ProjectSakura16.3/1.jpg" alt="Project Sakura 16.3 SS 1" width="320" /> | <img src="screenshots/ProjectSakura16.3/2.jpg" alt="Project Sakura 16.3 SS 2" width="320" /> |
 
 </details>
 
@@ -295,7 +295,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![EvolutionX 11.4 SS 1](screenshots/EvolutionX11.4/1.jpg) | ![EvolutionX 11.4 SS 2](screenshots/EvolutionX11.4/2.jpg) |
+| <img src="screenshots/EvolutionX11.4/1.jpg" alt="EvolutionX 11.4 SS 1" width="320" /> | <img src="screenshots/EvolutionX11.4/2.jpg" alt="EvolutionX 11.4 SS 2" width="320" /> |
 
 </details>
 
