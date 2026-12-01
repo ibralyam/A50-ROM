@@ -103,7 +103,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![RestlessOS 16.0 SS 1](screenshots/RestlessOS/1.jpg) | ![RestlessOS 16.0 SS 2](screenshots/RestlessOS/2.jpg) |
+| ![RestlessOS 16.0 SS 1](screenshots/RestlessOS/6316719083994419917_119.jpg) | ![RestlessOS 16.0 SS 2](screenshots/RestlessOS/6319042639826720260_119.jpg) |
+| ![RestlessOS 16.0 SS 3](screenshots/RestlessOS/6319042639826720261_119.jpg) | ![RestlessOS 16.0 SS 4](screenshots/RestlessOS/6319042639826720262_119.jpg) |
+| ![RestlessOS 16.0 SS 5](screenshots/RestlessOS/6319042639826720263_119.jpg) | ![RestlessOS 16.0 SS 6](screenshots/RestlessOS/6319042639826720264_119.jpg) |
+| ![RestlessOS 16.0 SS 7](screenshots/RestlessOS/6319042639826720265_119.jpg) | ![RestlessOS 16.0 SS 8](screenshots/RestlessOS/6319042639826720266_119.jpg) |
 
 </details>
 
