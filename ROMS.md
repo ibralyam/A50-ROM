@@ -72,10 +72,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| ![RisingOS 6.3 SS 1](screenshots/RisingOS6.3/6309682012008158537_119.jpg) | ![RisingOS 6.3 SS 2](screenshots/RisingOS6.3/6311933811821844312_119.jpg) |
-| ![RisingOS 6.3 SS 3](screenshots/RisingOS6.3/6312243036582256133_119.jpg) | ![RisingOS 6.3 SS 4](screenshots/RisingOS6.3/6312243036582256134_119.jpg) |
-| ![RisingOS 6.3 SS 5](screenshots/RisingOS6.3/6312243036582256136_119.jpg) | ![RisingOS 6.3 SS 6](screenshots/RisingOS6.3/6312243036582256137_119.jpg) |
-| ![RisingOS 6.3 SS 7](screenshots/RisingOS6.3/6312243036582256138_119.jpg) | ![RisingOS 6.3 SS 8](screenshots/RisingOS6.3/6312243036582256139_119.jpg) |
+| <img src="screenshots/RisingOS6.3/6309682012008158537_119.jpg" alt="RisingOS 6.3 SS 1" width="320" /> | <img src="screenshots/RisingOS6.3/6311933811821844312_119.jpg" alt="RisingOS 6.3 SS 2" width="320" /> |
+| <img src="screenshots/RisingOS6.3/6312243036582256133_119.jpg" alt="RisingOS 6.3 SS 3" width="320" /> | <img src="screenshots/RisingOS6.3/6312243036582256134_119.jpg" alt="RisingOS 6.3 SS 4" width="320" /> |
+| <img src="screenshots/RisingOS6.3/6312243036582256136_119.jpg" alt="RisingOS 6.3 SS 5" width="320" /> | <img src="screenshots/RisingOS6.3/6312243036582256137_119.jpg" alt="RisingOS 6.3 SS 6" width="320" /> |
+| <img src="screenshots/RisingOS6.3/6312243036582256138_119.jpg" alt="RisingOS 6.3 SS 7" width="320" /> | <img src="screenshots/RisingOS6.3/6312243036582256139_119.jpg" alt="RisingOS 6.3 SS 8" width="320" /> |
 
 </details>
 
