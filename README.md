@@ -62,7 +62,14 @@ The installer runs these steps in order:
 7. Runs the System Resizer.
 8. Installs BiTGApps (only on zips that include it).
 
-Newer zips also retry a failed write. If `dd` fails, the installer tries busybox `dd`, then `cat`.
+Newer installers also add:
+
+- A kernel choice with the volume keys, when the zip holds both kernels. Volume Up is enforcing (default). Volume Down is permissive.
+- A BiTGApps choice on zips that include it. Volume Up installs it (default). Volume Down keeps the ROM vanilla.
+- No key for 30 seconds picks the default.
+- Live progress while images are read and written, for example `352 MB / 5.2 GB (6%)`, and a time summary for each step.
+- A retry for a failed write. If `dd` fails, the installer tries busybox `dd`, then `cat`.
+- A copy of `SwiftBackup.apk` in `Download`, next to `KernelSU.apk`, if the zip carries it.
 
 ## Common features
 
@@ -92,7 +99,7 @@ These do not work on these ROMs for this phone:
 - Macro camera
 
 Each ROM has its own extra notes or issues in [ROMS.md](ROMS.md).
-The fingerprint tests are in [docs/FINGERPRINT.md](docs/FINGERPRINT.md).
+The fingerprint research is in its own repository: [A50-UDFPS-AOSP](https://github.com/ibralyam/A50-UDFPS-AOSP).
 
 ## Documents
 
@@ -104,10 +111,13 @@ The fingerprint tests are in [docs/FINGERPRINT.md](docs/FINGERPRINT.md).
 | [SOURCES.md](SOURCES.md) | Where each part comes from, and credits |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 | [RELEASE_TEMPLATE.md](RELEASE_TEMPLATE.md) | Text for each GitHub release |
+| [.github/ISSUE_TEMPLATE/bug-report.md](.github/ISSUE_TEMPLATE/bug-report.md) | What to send when you report a bug |
 
 ## Related
 
-Hybrid TWRP for the A50: https://github.com/ibralyam/TWRP-A50
+- Hybrid TWRP for the A50: https://github.com/ibralyam/TWRP-A50
+- Fingerprint (FOD) research: https://github.com/ibralyam/A50-UDFPS-AOSP
+- Profile and all projects: https://github.com/ibralyam
 
 ## Notice
 
