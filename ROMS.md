@@ -136,7 +136,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/AxionOS2.9/1.jpg" alt="AxionOS 2.9 SS 1" width="320" /> | <img src="screenshots/AxionOS2.9/2.jpg" alt="AxionOS 2.9 SS 2" width="320" /> |
+| <img src="screenshots/AxionOS2.9/6316719083994420035_119.jpg" alt="AxionOS 2.9 SS 1" width="320" /> | <img src="screenshots/AxionOS2.9/6316790840013034366_119.jpg" alt="AxionOS 2.9 SS 2" width="320" /> |
+| <img src="screenshots/AxionOS2.9/6316790840013034367_119.jpg" alt="AxionOS 2.9 SS 3" width="320" /> | <img src="screenshots/AxionOS2.9/6316790840013034368_119.jpg" alt="AxionOS 2.9 SS 4" width="320" /> |
+| <img src="screenshots/AxionOS2.9/6316790840013034369_119.jpg" alt="AxionOS 2.9 SS 5" width="320" /> | <img src="screenshots/AxionOS2.9/6316790840013034370_119.jpg" alt="AxionOS 2.9 SS 6" width="320" /> |
+| <img src="screenshots/AxionOS2.9/6316790840013034371_119.jpg" alt="AxionOS 2.9 SS 7" width="320" /> | <img src="screenshots/AxionOS2.9/6316790840013034372_119.jpg" alt="AxionOS 2.9 SS 8" width="320" /> |
 
 </details>
 
