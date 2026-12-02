@@ -194,7 +194,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/crDroid12.12/1.jpg" alt="crDroid 12.12 SS 1" width="320" /> | <img src="screenshots/crDroid12.12/2.jpg" alt="crDroid 12.12 SS 2" width="320" /> |
+| <img src="screenshots/crDroid12.12/6320989539912062950_119.jpg" alt="crDroid 12.12 SS 1" width="320" /> | <img src="screenshots/crDroid12.12/6323424421296674577_119.jpg" alt="crDroid 12.12 SS 2" width="320" /> |
+| <img src="screenshots/crDroid12.12/6323424421296674578_119.jpg" alt="crDroid 12.12 SS 3" width="320" /> | <img src="screenshots/crDroid12.12/6323424421296674572_119.jpg" alt="crDroid 12.12 SS 4" width="320" /> |
+| <img src="screenshots/crDroid12.12/6323424421296674573_119.jpg" alt="crDroid 12.12 SS 5" width="320" /> | <img src="screenshots/crDroid12.12/6323424421296674574_119.jpg" alt="crDroid 12.12 SS 6" width="320" /> |
+| <img src="screenshots/crDroid12.12/6323424421296674575_119.jpg" alt="crDroid 12.12 SS 7" width="320" /> | <img src="screenshots/crDroid12.12/6323424421296674576_119.jpg" alt="crDroid 12.12 SS 8" width="320" /> |
 
 </details>
 
