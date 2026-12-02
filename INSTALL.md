@@ -28,6 +28,9 @@ The value must match the one in the release notes.
 4. Go back, tap Install, and pick the zip.
 5. Swipe to flash. Do not use ADB sideload.
 6. Wait. The screen shows progress messages. The flash takes several minutes.
+   Newer zips may ask two questions on the screen. Each waits 30 seconds, then picks the default.
+   - Kernel: Volume Up is enforcing (default). Volume Down is permissive.
+   - BiTGApps: Volume Up installs it (default). Volume Down keeps the ROM vanilla.
 7. When you see "All done", tap Reboot, then System.
 8. The first boot can take up to 10 minutes.
 
