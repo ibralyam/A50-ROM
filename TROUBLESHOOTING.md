@@ -44,3 +44,25 @@ RestlessOS has no Google apps by design.
 
 In TWRP, tap Advanced, then Copy Log. The file is saved as `recovery.log`.
 Send it to https://t.me/ibralyam.
+
+## The package installer closes when I open an APK
+
+Seen on zips made before December 2026. The folder `/data/app` got the SELinux label `unlabeled`, so the installer could not make its session folder.
+Newer zips set the label for you.
+For an older install, open the TWRP terminal and run:
+
+```
+chcon u:object_r:apk_data_file:s0 /data/app
+```
+
+Then reboot. You can check the label first with `ls -dZ /data/app`. It should show `apk_data_file`.
+
+## The kernel or BiTGApps question did not wait for me
+
+Each question waits at most 30 seconds. With no key, the installer takes the default:
+enforcing kernel, and BiTGApps installed. Flash again if you wanted the other choice.
+
+## The progress percent stops below 100
+
+For xz images the real size is not known before the image is unpacked. The installer uses the partition size as the total. The percent is an estimate, and a step can finish before it reaches 100.
+The write step uses the exact size, so it ends at 100.
