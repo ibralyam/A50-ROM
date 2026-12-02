@@ -165,10 +165,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/InfinityX3.12/6321150909963313301.gif" alt="InfinityX 3.12 Preview GIF" width="320" /> | <img src="screenshots/InfinityX3.12/6321172621482992371_119.jpg" alt="InfinityX 3.12 SS 1" width="320" /> |
-| <img src="screenshots/InfinityX3.12/6321172621482992372_119.jpg" alt="InfinityX 3.12 SS 2" width="320" /> | <img src="screenshots/InfinityX3.12/6321172621482992373_119.jpg" alt="InfinityX 3.12 SS 3" width="320" /> |
-| <img src="screenshots/InfinityX3.12/6321172621482992374_119.jpg" alt="InfinityX 3.12 SS 4" width="320" /> | <img src="screenshots/InfinityX3.12/6321172621482992375_119.jpg" alt="InfinityX 3.12 SS 5" width="320" /> |
-| <img src="screenshots/InfinityX3.12/6321172621482992376_119.jpg" alt="InfinityX 3.12 SS 6" width="320" /> | <img src="screenshots/InfinityX3.12/6321172621482992377_119.jpg" alt="InfinityX 3.12 SS 7" width="320" /> |
+| <img src="screenshots/InfinityX3.12/6321150909963313301.gif" alt="InfinityX 3.12 Preview GIF" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992371_119.jpg" alt="InfinityX 3.12 SS 1" width="220" /> |
+| <img src="screenshots/InfinityX3.12/6321172621482992372_119.jpg" alt="InfinityX 3.12 SS 2" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992373_119.jpg" alt="InfinityX 3.12 SS 3" width="220" /> |
+| <img src="screenshots/InfinityX3.12/6321172621482992374_119.jpg" alt="InfinityX 3.12 SS 4" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992375_119.jpg" alt="InfinityX 3.12 SS 5" width="220" /> |
+| <img src="screenshots/InfinityX3.12/6321172621482992376_119.jpg" alt="InfinityX 3.12 SS 6" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992377_119.jpg" alt="InfinityX 3.12 SS 7" width="220" /> |
 
 </details>
 
