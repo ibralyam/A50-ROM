@@ -225,10 +225,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/PixelOS16.2/6328055435423850001_119.jpg" alt="PixelOS 16.2 SS 1" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705478_119.jpg" alt="PixelOS 16.2 SS 2" width="320" /> |
-| <img src="screenshots/PixelOS16.2/6325420610426705484_119.jpg" alt="PixelOS 16.2 SS 3" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705483_119.jpg" alt="PixelOS 16.2 SS 4" width="320" /> |
-| <img src="screenshots/PixelOS16.2/6325420610426705482_119.jpg" alt="PixelOS 16.2 SS 5" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705481_119.jpg" alt="PixelOS 16.2 SS 6" width="320" /> |
-| <img src="screenshots/PixelOS16.2/6325420610426705480_119.jpg" alt="PixelOS 16.2 SS 7" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705479_119.jpg" alt="PixelOS 16.2 SS 8" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6328055435423850001_119.jpg" alt="PixelOS 16.2 SS 1" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705484_119.jpg" alt="PixelOS 16.2 SS 2" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705483_119.jpg" alt="PixelOS 16.2 SS 3" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705482_119.jpg" alt="PixelOS 16.2 SS 4" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705481_119.jpg" alt="PixelOS 16.2 SS 5" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705480_119.jpg" alt="PixelOS 16.2 SS 6" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705479_119.jpg" alt="PixelOS 16.2 SS 7" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705478_119.jpg" alt="PixelOS 16.2 SS 8" width="320" /> |
 
 </details>
 
@@ -254,9 +254,9 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 | | |
 | :---: | :---: |
 | <img src="screenshots/DerpFest16.2/6325420610426705303_119.jpg" alt="DerpfestOS 16.2 SS 1" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705304_119.jpg" alt="DerpfestOS 16.2 SS 2" width="320" /> |
-| <img src="screenshots/DerpFest16.2/6325420610426705313_119.jpg" alt="DerpfestOS 16.2 SS 3" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705312_119.jpg" alt="DerpfestOS 16.2 SS 4" width="320" /> |
-| <img src="screenshots/DerpFest16.2/6325420610426705310_121.jpg" alt="DerpfestOS 16.2 SS 5" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705307_119.jpg" alt="DerpfestOS 16.2 SS 6" width="320" /> |
-| <img src="screenshots/DerpFest16.2/6325420610426705306_119.jpg" alt="DerpfestOS 16.2 SS 7" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705305_119.jpg" alt="DerpfestOS 16.2 SS 8" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705305_119.jpg" alt="DerpfestOS 16.2 SS 3" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705306_119.jpg" alt="DerpfestOS 16.2 SS 4" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705307_119.jpg" alt="DerpfestOS 16.2 SS 5" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705310_121.jpg" alt="DerpfestOS 16.2 SS 6" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705312_119.jpg" alt="DerpfestOS 16.2 SS 7" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705313_119.jpg" alt="DerpfestOS 16.2 SS 8" width="320" /> |
 
 </details>
 
@@ -271,7 +271,6 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
   - If hotspot or Private DNS does not work, set APN protocol to IPv4 only
 - **SHA-256:** `<paste hash here>`
 - **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
-
 ---
 
 ## Project Sakura 16.3
