@@ -168,7 +168,7 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 | <img src="screenshots/InfinityX3.12/6321150909963313301.gif" alt="InfinityX 3.12 Preview GIF" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992371_119.jpg" alt="InfinityX 3.12 SS 1" width="220" /> |
 | <img src="screenshots/InfinityX3.12/6321172621482992372_119.jpg" alt="InfinityX 3.12 SS 2" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992373_119.jpg" alt="InfinityX 3.12 SS 3" width="220" /> |
 | <img src="screenshots/InfinityX3.12/6321172621482992374_119.jpg" alt="InfinityX 3.12 SS 4" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992375_119.jpg" alt="InfinityX 3.12 SS 5" width="220" /> |
-| <img src="screenshots/InfinityX3.12/6321172621482992376_119.jpg" alt="InfinityX 3.12 SS 6" width="220" /> | <img src="screenshots/InfinityX3.12/6321172621482992377_119.jpg" alt="InfinityX 3.12 SS 7" width="220" /> |
+| <img src="screenshots/InfinityX3.12/6321172621482992376_119.jpg" alt="InfinityX 3.12 SS 6" width="320" /> | <img src="screenshots/InfinityX3.12/6321172621482992377_119.jpg" alt="InfinityX 3.12 SS 7" width="220" /> |
 
 </details>
 
@@ -225,7 +225,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/PixelOS16.2/1.jpg" alt="PixelOS 16.2 SS 1" width="320" /> | <img src="screenshots/PixelOS16.2/2.jpg" alt="PixelOS 16.2 SS 2" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705478_119.jpg" alt="PixelOS 16.2 SS 1" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705479_119.jpg" alt="PixelOS 16.2 SS 2" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705480_119.jpg" alt="PixelOS 16.2 SS 3" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705481_119.jpg" alt="PixelOS 16.2 SS 4" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705482_119.jpg" alt="PixelOS 16.2 SS 5" width="320" /> | <img src="screenshots/PixelOS16.2/6325420610426705483_119.jpg" alt="PixelOS 16.2 SS 6" width="320" /> |
+| <img src="screenshots/PixelOS16.2/6325420610426705484_119.jpg" alt="PixelOS 16.2 SS 7" width="320" /> | <img src="screenshots/PixelOS16.2/6328055435423850001_119.jpg" alt="PixelOS 16.2 SS 8" width="320" /> |
 
 </details>
 
@@ -250,7 +253,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/DerpFest16.2/1.jpg" alt="DerpfestOS 16.2 SS 1" width="320" /> | <img src="screenshots/DerpFest16.2/2.jpg" alt="DerpfestOS 16.2 SS 2" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705303_119.jpg" alt="DerpfestOS 16.2 SS 1" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705304_119.jpg" alt="DerpfestOS 16.2 SS 2" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705305_119.jpg" alt="DerpfestOS 16.2 SS 3" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705306_119.jpg" alt="DerpfestOS 16.2 SS 4" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705307_119.jpg" alt="DerpfestOS 16.2 SS 5" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705310_121.jpg" alt="DerpfestOS 16.2 SS 6" width="320" /> |
+| <img src="screenshots/DerpFest16.2/6325420610426705312_119.jpg" alt="DerpfestOS 16.2 SS 7" width="320" /> | <img src="screenshots/DerpFest16.2/6325420610426705313_119.jpg" alt="DerpfestOS 16.2 SS 8" width="320" /> |
 
 </details>
 
@@ -295,6 +301,8 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
   - Optional Treble App tweaks (`Treble app -> Misc`): enable `Traffic indicator fix` or `axion props` and reboot
 - **SHA-256:** `<paste hash here>`
 - **Source:** Vendor, GSI, Kernel, KSU Manager, MultiDisabler, System Resizer see [SOURCES.md](https://github.com/ibralyam/A50-ROM/blob/main/SOURCES.md) · [↑ Top](#rom-list)
+
+---
 
 ## EvolutionX 11.4
 
