@@ -277,7 +277,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/ProjectSakura16.3/1.jpg" alt="Project Sakura 16.3 SS 1" width="320" /> | <img src="screenshots/ProjectSakura16.3/2.jpg" alt="Project Sakura 16.3 SS 2" width="320" /> |
+| <img src="screenshots/ProjectSakura16.3/6329852076078339901_119.jpg" alt="Project Sakura 16.3 SS 1" width="320" /> | <img src="screenshots/ProjectSakura16.3/6329852076078339902_119.jpg" alt="Project Sakura 16.3 SS 2" width="320" /> |
+| <img src="screenshots/ProjectSakura16.3/6329852076078339903_119.jpg" alt="Project Sakura 16.3 SS 3" width="320" /> | <img src="screenshots/ProjectSakura16.3/6329852076078339904_119.jpg" alt="Project Sakura 16.3 SS 4" width="320" /> |
+| <img src="screenshots/ProjectSakura16.3/6329852076078339905_119.jpg" alt="Project Sakura 16.3 SS 5" width="320" /> | <img src="screenshots/ProjectSakura16.3/6329852076078339908_119.jpg" alt="Project Sakura 16.3 SS 6" width="320" /> |
+| <img src="screenshots/ProjectSakura16.3/6329852076078339915_119.jpg" alt="Project Sakura 16.3 SS 7" width="320" /> | <img src="screenshots/ProjectSakura16.3/6329930145698878720_119.jpg" alt="Project Sakura 16.3 SS 8" width="320" /> |
 
 </details>
 
