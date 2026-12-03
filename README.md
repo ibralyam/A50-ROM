@@ -115,7 +115,7 @@ The fingerprint research is in its own repository: [A50-UDFPS-AOSP](https://gith
 
 ## Related
 
-- Hybrid TWRP for the A50: https://github.com/ibralyam/TWRP-A50
+- My own TWRP for the A50: https://github.com/ibralyam/TWRP-A50
 - Fingerprint (FOD) research: https://github.com/ibralyam/A50-UDFPS-AOSP
 - Profile and all projects: https://github.com/ibralyam
 
