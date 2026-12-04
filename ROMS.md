@@ -313,10 +313,10 @@ All ROMs are repacked for the Samsung Galaxy A50 (`a505f`). Dates use `YYYY-MM-D
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/EvolutionX11.4/1.jpg" alt="EvolutionX 11.4 SS 1" width="320" /> | <img src="screenshots/EvolutionX11.4/2.jpg" alt="EvolutionX 11.4 SS 2" width="320" /> |
-| <img src="screenshots/EvolutionX11.4/3.jpg" alt="EvolutionX 11.4 SS 3" width="320" /> | <img src="screenshots/EvolutionX11.4/4.jpg" alt="EvolutionX 11.4 SS 4" width="320" /> |
-| <img src="screenshots/EvolutionX11.4/5.jpg" alt="EvolutionX 11.4 SS 5" width="320" /> | <img src="screenshots/EvolutionX11.4/6.jpg" alt="EvolutionX 11.4 SS 6" width="320" /> |
-| <img src="screenshots/EvolutionX11.4/7.jpg" alt="EvolutionX 11.4 SS 7" width="320" /> | |
+| <img src="screenshots/EvolutionX11.4/6334365300727420013_119.jpg" alt="EvolutionX 11.4 SS 1" width="320" /> | <img src="screenshots/EvolutionX11.4/6334818943763158070_119.jpg" alt="EvolutionX 11.4 SS 2" width="320" /> |
+| <img src="screenshots/EvolutionX11.4/6334818943763158071_119.jpg" alt="EvolutionX 11.4 SS 3" width="320" /> | <img src="screenshots/EvolutionX11.4/6334818943763158072_119.jpg" alt="EvolutionX 11.4 SS 4" width="320" /> |
+| <img src="screenshots/EvolutionX11.4/6334818943763158073_119.jpg" alt="EvolutionX 11.4 SS 5" width="320" /> | <img src="screenshots/EvolutionX11.4/6334818943763158074_119.jpg" alt="EvolutionX 11.4 SS 6" width="320" /> |
+| <img src="screenshots/EvolutionX11.4/6334818943763158075_119.jpg" alt="EvolutionX 11.4 SS 7" width="320" /> | <img src="screenshots/EvolutionX11.4/6334818943763158076_119.jpg" alt="EvolutionX 11.4 SS 8" width="320" /> |
 
 </details>
 
