@@ -101,25 +101,3 @@ These do not work on these ROMs for this phone:
 Each ROM has its own extra notes or issues in [ROMS.md](ROMS.md).
 The fingerprint research is in its own repository: [A50-UDFPS-AOSP](https://github.com/ibralyam/A50-UDFPS-AOSP).
 
-## Documents
-
-| File | What it covers |
-| --- | --- |
-| [INSTALL.md](INSTALL.md) | Step by step install, update and checks |
-| [ROMS.md](ROMS.md) | Every ROM: version, dates, features, issues |
-| [TROUBLESHOOTING.md](TROUBLESHOOTING.md) | Errors and fixes |
-| [SOURCES.md](SOURCES.md) | Where each part comes from, and credits |
-| [CHANGELOG.md](CHANGELOG.md) | Release history |
-| [RELEASE_TEMPLATE.md](RELEASE_TEMPLATE.md) | Text for each GitHub release |
-| [.github/ISSUE_TEMPLATE/bug-report.md](.github/ISSUE_TEMPLATE/bug-report.md) | What to send when you report a bug |
-
-## Related
-
-- My own TWRP for the A50: https://github.com/ibralyam/TWRP-A50
-- Fingerprint (FOD) research: https://github.com/ibralyam/A50-UDFPS-AOSP
-- Profile and all projects: https://github.com/ibralyam
-
-## Notice
-
-You flash at your own risk. Back up your data first.
-Do not redistribute these zips without credit.
